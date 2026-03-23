@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Home page for joe820.github.io" />
+    <title>joe820.github.io</title>
+    <style>
+      :root {
+        color-scheme: light;
+        --bg: #0b1220;
+        --panel: rgba(255, 255, 255, 0.06);
+        --text: #e6edf3;
+        --muted: rgba(230, 237, 243, 0.72);
+        --accent: #58a6ff;
+        --border: rgba(255, 255, 255, 0.14);
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        font-family: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji",
+          "Segoe UI Emoji";
+        background: radial-gradient(900px circle at 20% 10%, rgba(88, 166, 255, 0.35), transparent 40%),
+          radial-gradient(700px circle at 90% 30%, rgba(88, 166, 255, 0.18), transparent 45%), var(--bg);
+        color: var(--text);
+        line-height: 1.5;
+      }
+
+      a {
+        color: var(--accent);
+        text-decoration: none;
+      }
+      a:hover {
+        text-decoration: underline;
+      }
+
+      .wrap {
+        max-width: 980px;
+        margin: 0 auto;
+        padding: 56px 20px;
+      }
+
+      header {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 16px;
+        margin-bottom: 28px;
+      }
+
+      .brand {
+        display: flex;
+        flex-direction: column;
+        gap: 6px;
+      }
+
+      .brand h1 {
+        margin: 0;
+        font-size: 28px;
+        letter-spacing: 0.2px;
+      }
+
+      .brand p {
+        margin: 0;
+        color: var(--muted);
+      }
+
+      .card {
+        background: var(--panel);
+        border: 1px solid var(--border);
+        border-radius: 16px;
+        padding: 22px;
+        box-shadow: 0 12px 40px rgba(0, 0, 0, 0.25);
+      }
+
+      .grid {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 14px;
+      }
+
+      @media (min-width: 720px) {
+        .grid {
+          grid-template-columns: 1.2fr 0.8fr;
+          align-items: start;
+        }
+      }
+
+      .lead {
+        font-size: 18px;
+        margin: 0 0 14px;
+      }
+
+      ul {
+        margin: 0;
+        padding-left: 18px;
+        color: var(--muted);
+      }
+
+      .btnRow {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+        margin-top: 16px;
+      }
+
+      .btn {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        padding: 10px 14px;
+        border-radius: 999px;
+        border: 1px solid var(--border);
+        background: rgba(255, 255, 255, 0.04);
+        color: var(--text);
+      }
+      .btn:hover {
+        border-color: rgba(88, 166, 255, 0.6);
+      }
+
+      footer {
+        margin-top: 22px;
+        color: var(--muted);
+        font-size: 13px;
+      }
+
+      code {
+        background: rgba(255, 255, 255, 0.07);
+        border: 1px solid rgba(255, 255, 255, 0.1);
+        border-radius: 8px;
+        padding: 2px 8px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+      <header>
+        <div class="brand">
+          <h1>joe820.github.io</h1>
+          <p>GitHub Pages home page</p>
+        </div>
+        <div style="color: rgba(230, 237, 243, 0.6); font-size: 13px;">
+          <span>Last updated:</span> <span id="updatedAt">—</span>
+        </div>
+      </header>
+
+      <section class="card">
+        <div class="grid">
+          <div>
+            <p class="lead">Welcome! This is your landing page. Replace the content below anytime.</p>
+
+            <div class="btnRow" role="navigation" aria-label="Quick links">
+              <a class="btn" href="#" onclick="return false;">
+                About
+              </a>
+              <a class="btn" href="https://github.com/" target="_blank" rel="noreferrer">
+                GitHub
+              </a>
+              <a class="btn" href="#" onclick="return false;">
+                Contact
+              </a>
+            </div>
+          </div>
+
+          <aside>
+            <h2 style="margin: 0 0 10px; font-size: 16px;">What to edit</h2>
+            <ul>
+              <li>Update the page title in the <code>&lt;title&gt;</code> tag.</li>
+              <li>Change the welcome text and quick links.</li>
+              <li>Add your own sections or additional pages.</li>
+            </ul>
+          </aside>
+        </div>
+
+        <footer>
+          Tip: To make multiple pages, add more HTML files in the same folder and link to them.
+        </footer>
+      </section>
+    </div>
+
+    <script>
+      // Show a friendly "Last updated" label (based on the user's local clock).
+      const d = new Date();
+      const updatedAt = document.getElementById("updatedAt");
+      if (updatedAt) updatedAt.textContent = d.toLocaleDateString();
+    </script>
+  </body>
+</html>
+
